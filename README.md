@@ -20,9 +20,7 @@
 
 ### Connect with me:
 
-Email: [adeelshad04@gmail.com](mailto:adeelshad04@gmail.com)
-
-<a href="mailto:adeelshad04@gmail.com" target="_blank" rel="noreferrer"><img src="assets/gmail.svg" alt="Gmail" width="32" height="32"/></a>
+<a href="mailto:adeelshad04@gmail.com"><img src="assets/gmail.svg" alt="Gmail" width="32" height="32"/></a>
 <a href="https://www.linkedin.com/in/adeel-shad-549a78370/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" width="32" height="32"/></a>
 
 ---
