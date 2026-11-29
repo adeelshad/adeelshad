@@ -14,6 +14,30 @@
 
 ---
 
+### 🚀 Featured Projects:
+
+#### 🤟 [SignoraX: Pakistan Sign Language, Android app + ML](https://github.com/adeelshad/SignoraX-Android_Application)
+
+My final year project: a two-way sign language system.
+
+- **Sign → Text:** recognizes 45 PSL words from the camera using MediaPipe hand landmarks and a CNN + BiLSTM + Attention model (99.33% accuracy), trained on Azure ML.
+- **Text → Sign:** a 3D avatar named Joe, built in Blender, signs typed words inside the app.
+- **Native Android app** in Kotlin, with the full Python training and inference code in the `ml/` folder.
+
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white) ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white) ![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
+
+#### 🌐 [SignoraX Web: sign language translator in the browser](https://github.com/adeelshad/SIgnorax-Website)
+
+The same idea running entirely in the browser, with no backend.
+
+- **Sign → Text:** webcam hand tracking with a TensorFlow.js model.
+- **Text → Sign:** the Joe 3D avatar rendered with three.js, with Roman Urdu word aliases and phrase rules.
+- Built with React 19 and Vite.
+
+![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat&logo=threedotjs&logoColor=white) ![TensorFlow.js](https://img.shields.io/badge/TensorFlow.js-FF6F00?style=flat&logo=tensorflow&logoColor=white)
+
+---
+
 ### 🛠️ Languages and Tools:
 
 <p align="left">
