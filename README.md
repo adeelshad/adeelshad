@@ -10,7 +10,7 @@
 
 ### About Me
 
-- Recently Builded **SignoraX**, a two-way Pakistan Sign Language system (Android app, web app and ML)
+- Recently Created **SignoraX**, Bi-Directional Sign Language Translator (Android app, web app and ML)
 - Learning Web Development 
 - Focused on clean, responsive front-end interfaces and native Android apps
 - Ask me about: HTML/CSS, JavaScript, React, Kotlin, Android Studio
