@@ -1,6 +1,6 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:E23636,100:1B3A8C&height=220&section=header&text=Adeel%20Shad&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Front-End%20%26%20Android%20Developer&descSize=22&descAlignY=58)
+![Header](assets/header.svg)
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=E23636&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B+I'm+Adeel+Shad;Front-End+Developer;Android+Developer;Building+AI+sign+language+tools)
 
@@ -70,5 +70,5 @@ The same idea running entirely in the browser, with no backend.
 
 ![Top languages](https://github-readme-stats.vercel.app/api/top-langs?username=adeelshad&show_icons=true&locale=en&layout=compact&hide_border=true&bg_color=0D1117&title_color=E23636&text_color=C9D1D9)
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:1B3A8C,100:E23636&height=120&section=footer)
+![Footer](assets/footer.svg)
 
