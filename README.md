@@ -1,10 +1,20 @@
-# Hi 👋, I'm Adeel Shad
+<div align="center">
 
-### A Front-End  Developer and Android Developer from Pakistan
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:E23636,100:1B3A8C&height=220&section=header&text=Adeel%20Shad&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Front-End%20%26%20Android%20Developer&descSize=22&descAlignY=58)
 
-![coding](https://user-images.githubusercontent.com/74038190/212749171-b84692a8-2b04-4e3b-93ca-ac14705da224.gif)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=E23636&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B+I'm+Adeel+Shad;Front-End+Developer;Android+Developer;Building+AI+sign+language+tools)
 
 ![Profile views](https://komarev.com/ghpvc/?username=adeelshad&label=Profile%20views&color=0e75b6&style=flat)
+
+</div>
+
+### 🕸️ About Me
+
+- 🔭 Currently building **SignoraX**, a two-way Pakistan Sign Language system (Android app, web app and ML)
+- 🌱 Learning full-stack web development and Flutter
+- 🎯 Focused on clean, responsive front-end interfaces and native Android apps
+- 💬 Ask me about: HTML/CSS, JavaScript, React, Kotlin, Android Studio
+- 📫 Find me on LinkedIn below
 
 ---
 
@@ -58,4 +68,7 @@ The same idea running entirely in the browser, with no backend.
 
 ### 📊 GitHub Stats:
 
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs?username=adeelshad&show_icons=true&locale=en&layout=compact)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs?username=adeelshad&show_icons=true&locale=en&layout=compact&hide_border=true&bg_color=0D1117&title_color=E23636&text_color=C9D1D9)
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:1B3A8C,100:E23636&height=120&section=footer)
+
