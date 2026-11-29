@@ -35,7 +35,3 @@
 ### 📊 GitHub Stats:
 
 ![Top languages](https://github-readme-stats.vercel.app/api/top-langs?username=adeelshad&show_icons=true&locale=en&layout=compact)
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=adeelshad&show_icons=true&locale=en)
-
-![GitHub streak](https://streak-stats.demolab.com/?user=adeelshad)
